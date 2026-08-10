@@ -1,3 +1,5 @@
+<!-- yeet:user-friendly-title: Analyze network traffic -->
+
 # `netwatch`
 
 > **Network throughput as an 80s sunset.** A two-sided bar chart of live traffic over time — egress (TX) climbing up from a neon zero-axis, ingress (RX) falling down, newest sample on the right. One interface or all of them, sampled straight from the kernel's byte counters.
